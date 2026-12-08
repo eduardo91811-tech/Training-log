@@ -459,7 +459,7 @@ const WARMUPS = {
       { name: 'Rotación torácica',               desc: 'De rodillas en el tapete, mano detrás de la cabeza — rota el torso 10 veces cada lado. El jalón requiere extensión torácica limpia', time: '1.5 min', dot: '#3b82f6' },
       { name: 'Cat-cow (gato-vaca)',              desc: '10 repeticiones lentas con pausa — activa la cadena posterior antes de cargar la máquina', time: '1 min', dot: '#3b82f6' },
       { name: 'Retracción y depresión escapular', desc: 'Brazos al frente: junta los omóplatos Y bájalos juntos — 2 × 15. Esta combinación es exactamente el patrón del jalón', time: '1.5 min', dot: '#3b82f6' },
-      { name: 'Jalón con banda (muy ligero)',     desc: 'Banda amarilla en puerta alta, 15 reps lentas — programa el patrón neural antes de usar la pila de la máquina', time: '1.5 min', dot: '#3b82f6' },
+      { name: 'Jalón con Polea Ligera',     desc: 'Polea alta con pila ligera, 15 reps lentas — programa el patrón neural antes de subir la pila', time: '1.5 min', dot: '#3b82f6' },
       { name: 'Rotaciones de muñeca y antebrazo', desc: '15 rotaciones cada mano — previene tendinitis de codo que aparece en semanas de jalones y curls con carga real', time: '1 min', dot: '#3b82f6' },
       { name: 'Estiramiento de pecho en marco',   desc: 'Brazos en T en el marco de puerta, inclínate 30 seg — abre el pecho para que el jalón llegue a rango completo', time: '30 seg', dot: '#3b82f6' },
     ]
@@ -482,7 +482,7 @@ const WARMUPS = {
       { name: 'Cat-cow énfasis posterior',        desc: '10 reps lentas con pausa de 2 seg en posición de "vaca" — moviliza los extensores de cadera', time: '1.5 min', dot: '#10b981' },
       { name: 'Glute bridge unilateral lento',   desc: '8 reps cada pierna sin peso — activa el glúteo mayor antes de cargar el hip thrust', time: '1.5 min', dot: '#10b981' },
       { name: 'RDL sin peso (patrón)',            desc: '10 reps de bisagra de cadera sin carga — programa el patrón de empuje posterior antes de agregar mancuernas', time: '1.5 min', dot: '#10b981' },
-      { name: 'Activación de glúteo medio en tapete',  desc: 'Boca arriba, rodillas flexionadas — abre y cierra las rodillas (clamshell sin banda) 15 veces cada lado', time: '1.5 min', dot: '#10b981' },
+      { name: 'Activación de glúteo medio en tapete',  desc: 'Boca arriba, rodillas flexionadas — abre y cierra las rodillas 15 veces cada lado', time: '1.5 min', dot: '#10b981' },
       { name: 'Estiramiento de cadera en flexión', desc: 'Un pie adelante en posición de zancada, baja la rodilla trasera al suelo — 30 seg cada lado', time: '1 min', dot: '#10b981' },
     ]
   },
@@ -511,7 +511,7 @@ push: { exercises: [
   {
     name: 'Chest Press en Brazos de Prensa (Marcy)', muscle: 'Pecho mayor · Hombro anterior · Tríceps',
     spec: '4 × 8-10 · Brazos de prensa Marcy · Sistema polea alta', suggest: 'Pila que te permita 8 reps limpias — el rango completo vale más que el peso',
-    sets: 4, repsHint: '8-10', rest: 90,
+    sets: 4, repsHint: '8-10', rest: 150,
     instructions: [
       'Siéntate en el asiento con la espalda bien apoyada en el respaldo.',
       'Toma los mangos de los brazos de prensa a la altura del pecho.',
@@ -538,16 +538,16 @@ push: { exercises: [
   },
   {
     name: 'Press de Hombro con Mancuernas', muscle: 'Deltoides anterior y medial · Tríceps',
-    spec: '4 × 10-12 · Mancuernas ~9 kg', suggest: '~9 kg por mancuerna — sube cuando completes 12×4 con facilidad',
+    spec: '4 × 10-12 · Mancuernas ~9 kg · Banco a ~80°', suggest: 'Sentado en el banco reclinable a ~80° — sube cuando completes 12×4 con facilidad',
     sets: 4, repsHint: '10-12', rest: 75,
     instructions: [
-      'Siéntate en el asiento de la máquina (úsalo como banco).',
+      'Siéntate en el banco reclinable a ~80°, espalda y cabeza pegadas al respaldo.',
       'Mancuernas a la altura de hombros, palmas al frente.',
       'Presiona hacia arriba hasta casi extender los codos — no bloquees.',
       'Baja con control 2-3 segundos. Hombros no suben hacia las orejas.',
       'Mantén el abdomen apretado — no arquees la espalda baja.'
     ],
-    tip: 'Con la máquina como respaldo tienes más estabilidad que en el suelo. Eso te permite cargar más y aislar mejor el deltoides.'
+    tip: 'Con el banco reclinable como respaldo tienes más estabilidad que en el asiento de la máquina y no arqueas la espalda baja. Eso te permite cargar más y aislar mejor el deltoides.'
   },
   {
     name: 'Elevación Lateral con Mancuernas', muscle: 'Deltoides medial — ancho de hombros',
@@ -589,17 +589,18 @@ push: { exercises: [
     tip: 'Separar la cuerda al fondo activa más la porción lateral del tríceps que cualquier otro ejercicio. No omitas ese detalle.'
   },
   {
-    name: 'Pushdown de Tríceps (Barra Recta)', muscle: 'Tríceps — porción lateral y medial',
-    spec: '3 × 12-15 · Polea alta · Barra recta', suggest: 'Pila moderada — el agarre fijo suele dejarte cargar más que la cuerda',
-    sets: 3, repsHint: '12-15', rest: 60,
+    name: 'Patada de Tríceps con Mancuerna', muscle: 'Tríceps — porción larga y lateral',
+    spec: '3 × 12-15 c/lado · Mancuerna ~9 kg · Apoyo en banco', suggest: 'Peso ligero al inicio — el truco es mantener el codo fijo y extender completo',
+    sets: 3, repsHint: '12-15 c/lado', rest: 60,
     instructions: [
-      'Polea alta con la barra recta. Agarre prono, manos al ancho de hombros.',
-      'Codos fijos a los costados del torso — no los muevas durante el movimiento.',
-      'Empuja la barra hacia abajo hasta extender completamente los codos.',
-      'Aprieta el tríceps 1 segundo abajo, sin encorvar los hombros hacia adelante.',
-      'Regresa lento hasta que los antebrazos queden paralelos al suelo.'
+      'Apoya una mano y una rodilla en el banco, espalda recta y paralela al suelo.',
+      'Toma la mancuerna con la otra mano, codo pegado al costado y flexionado a 90°.',
+      'Extiende el antebrazo hacia atrás hasta que el brazo quede recto — aprieta el tríceps 1 segundo.',
+      'El codo NO se mueve durante el movimiento — solo el antebrazo.',
+      'Baja lento hasta los 90° sin dejar caer la mancuerna.',
+      'Completa todas las reps de un brazo antes de cambiar.'
     ],
-    tip: 'Mismo patrón que el pushdown de cuerda, pero con agarre fijo. Llega a 15 reps con técnica limpia en todas las series antes de subir carga.'
+    tip: 'Ángulo distinto a los dos ejercicios de polea: aquí el tríceps trabaja con el brazo detrás del torso y en contracción máxima. Si no sientes el tríceps, baja el peso: la patada se arruina cuando el peso te obliga a balancear el cuerpo.'
   },
   {
     name: 'Extensión de Tríceps Overhead (Barra Recta)', muscle: 'Tríceps — porción larga (cabeza larga)',
@@ -623,7 +624,7 @@ pull: { exercises: [
   {
     name: 'Jalón al Pecho Agarre Ancho', muscle: 'Dorsal mayor · Redondo mayor · Bíceps',
     spec: '4 × 8-10 · Polea alta · Barra curva Marcy', suggest: 'Pila que permita 8 reps con técnica limpia — el peso va después',
-    sets: 4, repsHint: '8-10', rest: 90,
+    sets: 4, repsHint: '8-10', rest: 150,
     instructions: [
       'Agarre prono (palmas hacia adelante) más ancho que los hombros en la barra curva.',
       'Inclínate ligeramente hacia atrás (~15°). Pecho afuera, escápulas abajo.',
@@ -631,7 +632,7 @@ pull: { exercises: [
       'Aprieta los omóplatos al juntar — mantén 1 segundo.',
       'Sube lento controlando el estiramiento del dorsal.'
     ],
-    tip: 'Este es el ejercicio que más cambia con la máquina. Con bandas nunca podías cargar suficiente para estimular el dorsal en serio. Ahora sí. Piensa en "meter los codos al suelo" para aislar el dorsal.'
+    tip: 'Este es el ejercicio que más cambia con la máquina. Ahora sí puedes cargar suficiente para estimular el dorsal en serio. Piensa en "meter los codos al suelo" para aislar el dorsal.'
   },
   {
     name: 'Jalón Neutro con V-Bar', muscle: 'Dorsal inferior · Redondo mayor · Bíceps',
@@ -759,7 +760,7 @@ pull: { exercises: [
   {
     name: 'Sentadilla con Mancuernas (Goblet)', muscle: 'Cuádriceps · Glúteo · Core',
     spec: '4 × 10-12 · Mancuernas ~9 kg c/mano', suggest: 'Goblet (1 mancuerna al pecho) o bimano a los lados',
-    sets: 4, repsHint: '10-12', rest: 90,
+    sets: 4, repsHint: '10-12', rest: 150,
     instructions: [
       'Pies al ancho de hombros, puntas ligeramente abiertas (~30°).',
       'Mancuerna sostenida vertical al pecho (goblet) o una en cada mano a los lados.',
@@ -822,18 +823,18 @@ pull: { exercises: [
     tip: 'La pantorrilla necesita rango completo Y volumen alto para crecer. Es uno de los músculos más resistentes del cuerpo — media reps no sirven aquí.'
   },
   {
-    name: 'Ab Crunch en Polea Media', muscle: 'Recto abdominal · Oblicuos — core con resistencia progresiva',
-    spec: '3 × 15-20 · Polea media · Correa abdominal incluida', suggest: 'Pila ligera al inicio — el core no necesita mucho peso para responder',
+    name: 'Abdominales en Banco Inclinado', muscle: 'Recto abdominal · Oblicuos — core con peso corporal',
+    spec: '3 × 15-20 · Banco inclinado ~30° · Peso corporal', suggest: 'Manos en el pecho — si 20 reps se te hacen fáciles, abraza una mancuerna',
     sets: 3, repsHint: '15-20', rest: 45,
     instructions: [
-      'Conecta la correa abdominal a la polea media. De rodillas frente a la máquina.',
-      'Toma la correa detrás de la nuca o sobre los hombros.',
-      'Flexiona el tronco hacia adelante y abajo contrayendo el abdomen — no jales con los brazos.',
-      'El movimiento es pequeño (30-40°) — no es una sentadilla, es una contracción abdominal.',
-      'Mantén la contracción 1 segundo. Regresa lento sin que el peso rebote.',
-      'Exhala al contraer, inhala al regresar.'
+      'Ajusta el banco a ~30° de inclinación, pies enganchados en los soportes.',
+      'Acuéstate boca arriba, manos cruzadas en el pecho (no detrás de la nuca).',
+      'Sube enrollando la columna vértebra por vértebra — el abdomen levanta el tronco, no los brazos.',
+      'Aprieta el abdomen 1 segundo arriba.',
+      'Baja lento sin dejarte caer — no te acuestes del todo entre reps.',
+      'Exhala al subir, inhala al bajar.'
     ],
-    tip: 'Único ejercicio de core con carga progresiva real en tu setup. A diferencia de la plancha (isométrico), aquí puedes aumentar la pila semana a semana como cualquier músculo. El abdomen responde al entrenamiento de fuerza igual que los demás grupos musculares.'
+    tip: 'El banco inclinado carga el abdomen en todo el rango sin necesitar polea. Si el cuello te jala, es señal de que estás subiendo con los brazos: mantén las manos en el pecho.'
   },
 ]},
 
@@ -844,7 +845,7 @@ pull: { exercises: [
   {
     name: 'Hip Hinge / Peso Muerto con Mancuernas', muscle: 'Femoral · Glúteo · Erector espinal',
     spec: '4 × 10-12 · Mancuernas ~9 kg c/mano', suggest: '~9 kg por mancuerna — espalda neutral es más importante que el peso',
-    sets: 4, repsHint: '10-12', rest: 90,
+    sets: 4, repsHint: '10-12', rest: 150,
     instructions: [
       'De pie, mancuernas frente a ti con agarre neutro.',
       'Rodillas ligeramente flexionadas y FIJAS durante todo el movimiento.',
@@ -868,7 +869,7 @@ pull: { exercises: [
     tip: 'El excéntrico (bajar) es donde ocurre más daño muscular y por tanto más hipertrofia. Baja siempre con control total. Si tienes que dejar caer el peso, reduce la pila.'
   },
   {
-    name: 'Hip Thrust con Banda', muscle: 'Glúteo mayor — máxima activación',
+    name: 'Hip Thrust con Polainas', muscle: 'Glúteo mayor — máxima activación',
     spec: '4 × 15-20 · Polainas en tobillo · En el tapete', suggest: 'Polaina 5 lb cada tobillo — pausa arriba es lo que activa el glúteo',
     sets: 4, repsHint: '15-20', rest: 60,
     instructions: [
@@ -878,7 +879,7 @@ pull: { exercises: [
       'Aprieta el glúteo al máximo arriba 1-2 segundos — sin eso es solo un movimiento, no un ejercicio.',
       'Baja sin que la cadera toque el suelo — tensión constante en todo momento.'
     ],
-    tip: 'Sin superficie elevada ni banda, el hip thrust en piso con polaina sigue siendo altamente efectivo si mantienes la pausa arriba. La activación del glúteo viene de la contracción isométrica, no solo del rango de movimiento.'
+    tip: 'Sin superficie elevada, el hip thrust en piso con polaina sigue siendo altamente efectivo si mantienes la pausa arriba. La activación del glúteo viene de la contracción isométrica, no solo del rango de movimiento.'
   },
   {
     name: 'Elevación de Pantorrilla a Una Pierna', muscle: 'Gastrocnemio · Soleo',
@@ -892,6 +893,32 @@ pull: { exercises: [
       'Baja lento. Completa todas las reps de una pierna antes de cambiar.'
     ],
     tip: 'Segunda exposición semanal de pantorrilla (la primera es el miércoles). Con una sola pierna 9 kg ya es carga real — el volumen repartido en 2 días funciona mejor que 7 series en uno.'
+  },
+  {
+    name: 'Puente de Glúteo a Una Pierna', muscle: 'Glúteo mayor · Femoral',
+    spec: '3 × 12 c/lado · Peso corporal · En el tapete', suggest: 'Empuja con el talón y aprieta el glúteo 2 seg arriba',
+    sets: 3, repsHint: '12 c/lado', rest: 60,
+    instructions: [
+      'Acuéstate boca arriba en el tapete, una rodilla flexionada con el pie plano, la otra pierna extendida hacia arriba.',
+      'Empuja con el talón del pie apoyado hasta que la cadera quede en línea recta con hombros y rodilla.',
+      'Aprieta el glúteo 2 segundos arriba — sin arquear la espalda baja.',
+      'Baja lento sin que la cadera toque el suelo.',
+      'Completa todas las reps de una pierna antes de cambiar.'
+    ],
+    tip: 'Segunda exposición de glúteo en la semana sin cargar la espalda: el hip thrust ya lo trabaja pesado, este lo aísla pierna por pierna y corrige desbalances.'
+  },
+  {
+    name: 'Abdominales en Banco Inclinado (Segunda Frecuencia)', muscle: 'Abdomen — recto abdominal',
+    spec: '3 × 15-20 · Banco inclinado ~30° · Peso corporal', suggest: 'Misma técnica que el miércoles — enrolla la columna, no jales con el cuello',
+    sets: 3, repsHint: '15-20', rest: 45,
+    instructions: [
+      'Mismo setup que el miércoles: banco a ~30°, pies enganchados.',
+      'Manos cruzadas en el pecho, sube enrollando la columna.',
+      'Aprieta el abdomen 1 segundo arriba.',
+      'Baja lento sin acostarte del todo entre reps.',
+      'Respira: exhala al subir, inhala al bajar.'
+    ],
+    tip: 'Segunda frecuencia de abdomen en la semana: con 3 series el miércoles y 3 el viernes llegas a 6 directas, suficiente para que el core acompañe al resto del cuerpo.'
   },
 ]},
 
@@ -926,17 +953,17 @@ combo: { exercises: [
     tip: 'El Arnold activa los tres haces del deltoides en un solo movimiento gracias a la rotación. Segunda frecuencia de hombros con variante más completa que el press normal.'
   },
   {
-    name: 'Chest Press en Brazos de Prensa (Segunda Frecuencia)', muscle: 'Pecho mayor · Tríceps — segunda exposición semanal',
-    spec: '3 × 12-15 · Brazos de prensa Marcy · Pila menor que el lunes', suggest: 'Reduce la pila ~20% vs el lunes — más reps, mismo movimiento',
-    sets: 3, repsHint: '12-15', rest: 60,
+    name: 'Press Inclinado con Mancuernas', muscle: 'Pecho superior (clavicular) · Hombro anterior · Tríceps',
+    spec: '3 × 10-12 · Banco inclinado ~30° · Mancuernas ~9 kg', suggest: 'Banco a 30°, no más — más inclinación se lo lleva el hombro',
+    sets: 3, repsHint: '10-12', rest: 75,
     instructions: [
-      'Mismo setup que el lunes — sentado, espalda pegada al respaldo.',
-      'Pila más ligera para llegar a 15 reps con técnica limpia.',
-      'Excéntrico 3 segundos en cada rep — el control en la bajada es el objetivo.',
-      'En la última serie: lleva hasta el fallo técnico.',
+      'Ajusta el banco a ~30° de inclinación, espalda y cabeza pegadas al respaldo.',
+      'Mancuernas a la altura del pecho superior, palmas al frente, codos a ~45° del torso.',
+      'Presiona hacia arriba y ligeramente hacia adentro — las mancuernas casi se tocan arriba.',
+      'Baja con control 2-3 segundos hasta sentir estiramiento en el pecho superior.',
       'No bloquees los codos arriba — mantén tensión constante.'
     ],
-    tip: 'Segunda frecuencia del mismo patrón de empuje con más volumen de reps. Distinto estímulo al lunes (más peso, menos reps) aunque sea el mismo movimiento.'
+    tip: 'El hueco que tenía el programa: todo el pecho era plano. El inclinado a 30° es el único ángulo que carga de verdad el pecho superior, y con el banco reclinable ya lo tienes. Segunda frecuencia de pecho con ángulo nuevo, sin sumar series.'
   },
   {
     name: 'Extensión de Tríceps Overhead (Barra Recta · Segunda Frecuencia)', muscle: 'Tríceps — porción larga · Segunda exposición',

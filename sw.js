@@ -3,7 +3,7 @@
 // - Íconos y manifest: caché primero y se actualizan en segundo plano.
 // - Fuentes de Google: caché primero (para que se vean sin conexión).
 // Sube VERSION solo si cambias la lista CORE.
-const VERSION = 'training-log-v2';
+const VERSION = 'training-log-v3';
 const CORE = ['./', './index.html', './manifest.json', './icon-192.png', './icon-512.png'];
 const NAV_TIMEOUT_MS = 3000;
 
